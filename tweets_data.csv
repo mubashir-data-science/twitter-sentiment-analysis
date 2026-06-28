@@ -1,0 +1,1001 @@
+id,tweet,sentiment
+1,Excellent service very happy id0,positive
+2,Great experience highly recommend id1,positive
+3,Wonderful exceeded expectations id2,positive
+4,I love this product amazing quality id3,positive
+5,Average quality for the price id4,neutral
+6,I love this product amazing quality id5,positive
+7,Excellent service very happy id6,positive
+8,Great experience highly recommend id7,positive
+9,Wonderful exceeded expectations id8,positive
+10,Best purchase ever so satisfied id9,positive
+11,Very disappointed poor quality id10,negative
+12,Terrible product waste of money id11,negative
+13,Excellent service very happy id12,positive
+14,Best purchase ever so satisfied id13,positive
+15,Wonderful exceeded expectations id14,positive
+16,Horrible service rude staff id15,negative
+17,I love this product amazing quality id16,positive
+18,I love this product amazing quality id17,positive
+19,I love this product amazing quality id18,positive
+20,Horrible service rude staff id19,negative
+21,Best purchase ever so satisfied id20,positive
+22,Excellent service very happy id21,positive
+23,Very disappointed poor quality id22,negative
+24,Very disappointed poor quality id23,negative
+25,Worst purchase total scam id24,negative
+26,Delivery was fine product average id25,neutral
+27,Horrible service rude staff id26,negative
+28,Wonderful exceeded expectations id27,positive
+29,Not bad not great just normal id28,neutral
+30,Terrible product waste of money id29,negative
+31,Wonderful exceeded expectations id30,positive
+32,Wonderful exceeded expectations id31,positive
+33,Not bad not great just normal id32,neutral
+34,Average quality for the price id33,neutral
+35,Neither good nor bad just okay id34,neutral
+36,Excellent service very happy id35,positive
+37,Wonderful exceeded expectations id36,positive
+38,I love this product amazing quality id37,positive
+39,Best purchase ever so satisfied id38,positive
+40,Great experience highly recommend id39,positive
+41,Best purchase ever so satisfied id40,positive
+42,I love this product amazing quality id41,positive
+43,Not bad not great just normal id42,neutral
+44,Great experience highly recommend id43,positive
+45,Worst purchase total scam id44,negative
+46,Best purchase ever so satisfied id45,positive
+47,Wonderful exceeded expectations id46,positive
+48,Terrible product waste of money id47,negative
+49,Not bad not great just normal id48,neutral
+50,Wonderful exceeded expectations id49,positive
+51,Very disappointed poor quality id50,negative
+52,Great experience highly recommend id51,positive
+53,Excellent service very happy id52,positive
+54,Average quality for the price id53,neutral
+55,Excellent service very happy id54,positive
+56,Average quality for the price id55,neutral
+57,Product arrived okay packaging fine id56,neutral
+58,Wonderful exceeded expectations id57,positive
+59,Not bad not great just normal id58,neutral
+60,Best purchase ever so satisfied id59,positive
+61,Neither good nor bad just okay id60,neutral
+62,Wonderful exceeded expectations id61,positive
+63,Great experience highly recommend id62,positive
+64,Very disappointed poor quality id63,negative
+65,Best purchase ever so satisfied id64,positive
+66,Average quality for the price id65,neutral
+67,Neither good nor bad just okay id66,neutral
+68,Not bad not great just normal id67,neutral
+69,Awful experience never buying again id68,negative
+70,Best purchase ever so satisfied id69,positive
+71,Not bad not great just normal id70,neutral
+72,Terrible product waste of money id71,negative
+73,Very disappointed poor quality id72,negative
+74,Not bad not great just normal id73,neutral
+75,Great experience highly recommend id74,positive
+76,Excellent service very happy id75,positive
+77,Neither good nor bad just okay id76,neutral
+78,Neither good nor bad just okay id77,neutral
+79,Delivery was fine product average id78,neutral
+80,Terrible product waste of money id79,negative
+81,Worst purchase total scam id80,negative
+82,Excellent service very happy id81,positive
+83,Best purchase ever so satisfied id82,positive
+84,Average quality for the price id83,neutral
+85,Great experience highly recommend id84,positive
+86,Not bad not great just normal id85,neutral
+87,Awful experience never buying again id86,negative
+88,Wonderful exceeded expectations id87,positive
+89,I love this product amazing quality id88,positive
+90,Horrible service rude staff id89,negative
+91,Wonderful exceeded expectations id90,positive
+92,Average quality for the price id91,neutral
+93,Delivery was fine product average id92,neutral
+94,Wonderful exceeded expectations id93,positive
+95,Excellent service very happy id94,positive
+96,Wonderful exceeded expectations id95,positive
+97,Wonderful exceeded expectations id96,positive
+98,Excellent service very happy id97,positive
+99,Excellent service very happy id98,positive
+100,Awful experience never buying again id99,negative
+101,Product arrived okay packaging fine id100,neutral
+102,Terrible product waste of money id101,negative
+103,Not bad not great just normal id102,neutral
+104,Wonderful exceeded expectations id103,positive
+105,Worst purchase total scam id104,negative
+106,Average quality for the price id105,neutral
+107,I love this product amazing quality id106,positive
+108,Great experience highly recommend id107,positive
+109,Worst purchase total scam id108,negative
+110,Wonderful exceeded expectations id109,positive
+111,I love this product amazing quality id110,positive
+112,Worst purchase total scam id111,negative
+113,Wonderful exceeded expectations id112,positive
+114,I love this product amazing quality id113,positive
+115,Excellent service very happy id114,positive
+116,Great experience highly recommend id115,positive
+117,I love this product amazing quality id116,positive
+118,Delivery was fine product average id117,neutral
+119,Not bad not great just normal id118,neutral
+120,Average quality for the price id119,neutral
+121,Excellent service very happy id120,positive
+122,Average quality for the price id121,neutral
+123,Not bad not great just normal id122,neutral
+124,Average quality for the price id123,neutral
+125,Product arrived okay packaging fine id124,neutral
+126,Excellent service very happy id125,positive
+127,Average quality for the price id126,neutral
+128,Average quality for the price id127,neutral
+129,Great experience highly recommend id128,positive
+130,Worst purchase total scam id129,negative
+131,Delivery was fine product average id130,neutral
+132,Worst purchase total scam id131,negative
+133,Product arrived okay packaging fine id132,neutral
+134,Wonderful exceeded expectations id133,positive
+135,I love this product amazing quality id134,positive
+136,Excellent service very happy id135,positive
+137,Best purchase ever so satisfied id136,positive
+138,Wonderful exceeded expectations id137,positive
+139,Great experience highly recommend id138,positive
+140,Worst purchase total scam id139,negative
+141,Excellent service very happy id140,positive
+142,Product arrived okay packaging fine id141,neutral
+143,I love this product amazing quality id142,positive
+144,Very disappointed poor quality id143,negative
+145,Horrible service rude staff id144,negative
+146,Great experience highly recommend id145,positive
+147,Great experience highly recommend id146,positive
+148,Great experience highly recommend id147,positive
+149,Excellent service very happy id148,positive
+150,Delivery was fine product average id149,neutral
+151,Great experience highly recommend id150,positive
+152,Great experience highly recommend id151,positive
+153,Worst purchase total scam id152,negative
+154,Not bad not great just normal id153,neutral
+155,Worst purchase total scam id154,negative
+156,Delivery was fine product average id155,neutral
+157,Best purchase ever so satisfied id156,positive
+158,I love this product amazing quality id157,positive
+159,Neither good nor bad just okay id158,neutral
+160,Very disappointed poor quality id159,negative
+161,Excellent service very happy id160,positive
+162,Not bad not great just normal id161,neutral
+163,Best purchase ever so satisfied id162,positive
+164,Best purchase ever so satisfied id163,positive
+165,Awful experience never buying again id164,negative
+166,Great experience highly recommend id165,positive
+167,Not bad not great just normal id166,neutral
+168,Best purchase ever so satisfied id167,positive
+169,Not bad not great just normal id168,neutral
+170,Wonderful exceeded expectations id169,positive
+171,Best purchase ever so satisfied id170,positive
+172,Product arrived okay packaging fine id171,neutral
+173,I love this product amazing quality id172,positive
+174,Best purchase ever so satisfied id173,positive
+175,Excellent service very happy id174,positive
+176,Average quality for the price id175,neutral
+177,Neither good nor bad just okay id176,neutral
+178,Very disappointed poor quality id177,negative
+179,Excellent service very happy id178,positive
+180,Worst purchase total scam id179,negative
+181,Delivery was fine product average id180,neutral
+182,I love this product amazing quality id181,positive
+183,Great experience highly recommend id182,positive
+184,Horrible service rude staff id183,negative
+185,Terrible product waste of money id184,negative
+186,Delivery was fine product average id185,neutral
+187,I love this product amazing quality id186,positive
+188,Wonderful exceeded expectations id187,positive
+189,Product arrived okay packaging fine id188,neutral
+190,Great experience highly recommend id189,positive
+191,Wonderful exceeded expectations id190,positive
+192,Great experience highly recommend id191,positive
+193,Best purchase ever so satisfied id192,positive
+194,Very disappointed poor quality id193,negative
+195,Neither good nor bad just okay id194,neutral
+196,Awful experience never buying again id195,negative
+197,Wonderful exceeded expectations id196,positive
+198,Average quality for the price id197,neutral
+199,Great experience highly recommend id198,positive
+200,I love this product amazing quality id199,positive
+201,Best purchase ever so satisfied id200,positive
+202,I love this product amazing quality id201,positive
+203,Horrible service rude staff id202,negative
+204,Great experience highly recommend id203,positive
+205,Horrible service rude staff id204,negative
+206,Terrible product waste of money id205,negative
+207,I love this product amazing quality id206,positive
+208,Great experience highly recommend id207,positive
+209,Excellent service very happy id208,positive
+210,Wonderful exceeded expectations id209,positive
+211,Great experience highly recommend id210,positive
+212,Excellent service very happy id211,positive
+213,Product arrived okay packaging fine id212,neutral
+214,Delivery was fine product average id213,neutral
+215,I love this product amazing quality id214,positive
+216,I love this product amazing quality id215,positive
+217,Delivery was fine product average id216,neutral
+218,Awful experience never buying again id217,negative
+219,Wonderful exceeded expectations id218,positive
+220,Best purchase ever so satisfied id219,positive
+221,Neither good nor bad just okay id220,neutral
+222,Great experience highly recommend id221,positive
+223,Neither good nor bad just okay id222,neutral
+224,Awful experience never buying again id223,negative
+225,Not bad not great just normal id224,neutral
+226,Best purchase ever so satisfied id225,positive
+227,Average quality for the price id226,neutral
+228,Worst purchase total scam id227,negative
+229,Average quality for the price id228,neutral
+230,Wonderful exceeded expectations id229,positive
+231,Delivery was fine product average id230,neutral
+232,Wonderful exceeded expectations id231,positive
+233,Great experience highly recommend id232,positive
+234,Wonderful exceeded expectations id233,positive
+235,Great experience highly recommend id234,positive
+236,I love this product amazing quality id235,positive
+237,I love this product amazing quality id236,positive
+238,Neither good nor bad just okay id237,neutral
+239,Very disappointed poor quality id238,negative
+240,Great experience highly recommend id239,positive
+241,Excellent service very happy id240,positive
+242,Average quality for the price id241,neutral
+243,Worst purchase total scam id242,negative
+244,Neither good nor bad just okay id243,neutral
+245,Terrible product waste of money id244,negative
+246,Great experience highly recommend id245,positive
+247,Wonderful exceeded expectations id246,positive
+248,Wonderful exceeded expectations id247,positive
+249,Awful experience never buying again id248,negative
+250,Not bad not great just normal id249,neutral
+251,Excellent service very happy id250,positive
+252,Excellent service very happy id251,positive
+253,Not bad not great just normal id252,neutral
+254,Not bad not great just normal id253,neutral
+255,Awful experience never buying again id254,negative
+256,I love this product amazing quality id255,positive
+257,Product arrived okay packaging fine id256,neutral
+258,Awful experience never buying again id257,negative
+259,Average quality for the price id258,neutral
+260,Delivery was fine product average id259,neutral
+261,Wonderful exceeded expectations id260,positive
+262,Great experience highly recommend id261,positive
+263,Neither good nor bad just okay id262,neutral
+264,Neither good nor bad just okay id263,neutral
+265,Great experience highly recommend id264,positive
+266,Horrible service rude staff id265,negative
+267,Wonderful exceeded expectations id266,positive
+268,I love this product amazing quality id267,positive
+269,Great experience highly recommend id268,positive
+270,Awful experience never buying again id269,negative
+271,Average quality for the price id270,neutral
+272,Excellent service very happy id271,positive
+273,Excellent service very happy id272,positive
+274,Product arrived okay packaging fine id273,neutral
+275,Average quality for the price id274,neutral
+276,Worst purchase total scam id275,negative
+277,Very disappointed poor quality id276,negative
+278,Best purchase ever so satisfied id277,positive
+279,Very disappointed poor quality id278,negative
+280,Wonderful exceeded expectations id279,positive
+281,Horrible service rude staff id280,negative
+282,Not bad not great just normal id281,neutral
+283,Excellent service very happy id282,positive
+284,Neither good nor bad just okay id283,neutral
+285,Not bad not great just normal id284,neutral
+286,Best purchase ever so satisfied id285,positive
+287,I love this product amazing quality id286,positive
+288,Great experience highly recommend id287,positive
+289,Excellent service very happy id288,positive
+290,Great experience highly recommend id289,positive
+291,Neither good nor bad just okay id290,neutral
+292,Wonderful exceeded expectations id291,positive
+293,I love this product amazing quality id292,positive
+294,Wonderful exceeded expectations id293,positive
+295,Average quality for the price id294,neutral
+296,Horrible service rude staff id295,negative
+297,Horrible service rude staff id296,negative
+298,Very disappointed poor quality id297,negative
+299,Best purchase ever so satisfied id298,positive
+300,Not bad not great just normal id299,neutral
+301,Neither good nor bad just okay id300,neutral
+302,Best purchase ever so satisfied id301,positive
+303,Best purchase ever so satisfied id302,positive
+304,Wonderful exceeded expectations id303,positive
+305,Excellent service very happy id304,positive
+306,Excellent service very happy id305,positive
+307,I love this product amazing quality id306,positive
+308,Wonderful exceeded expectations id307,positive
+309,Worst purchase total scam id308,negative
+310,I love this product amazing quality id309,positive
+311,I love this product amazing quality id310,positive
+312,Great experience highly recommend id311,positive
+313,Not bad not great just normal id312,neutral
+314,Best purchase ever so satisfied id313,positive
+315,Not bad not great just normal id314,neutral
+316,Not bad not great just normal id315,neutral
+317,Great experience highly recommend id316,positive
+318,I love this product amazing quality id317,positive
+319,Terrible product waste of money id318,negative
+320,I love this product amazing quality id319,positive
+321,Not bad not great just normal id320,neutral
+322,Worst purchase total scam id321,negative
+323,Product arrived okay packaging fine id322,neutral
+324,Worst purchase total scam id323,negative
+325,Awful experience never buying again id324,negative
+326,Not bad not great just normal id325,neutral
+327,Excellent service very happy id326,positive
+328,Delivery was fine product average id327,neutral
+329,Product arrived okay packaging fine id328,neutral
+330,Great experience highly recommend id329,positive
+331,Average quality for the price id330,neutral
+332,Wonderful exceeded expectations id331,positive
+333,Terrible product waste of money id332,negative
+334,Best purchase ever so satisfied id333,positive
+335,Great experience highly recommend id334,positive
+336,Great experience highly recommend id335,positive
+337,Neither good nor bad just okay id336,neutral
+338,Worst purchase total scam id337,negative
+339,Wonderful exceeded expectations id338,positive
+340,I love this product amazing quality id339,positive
+341,Awful experience never buying again id340,negative
+342,Best purchase ever so satisfied id341,positive
+343,Delivery was fine product average id342,neutral
+344,Excellent service very happy id343,positive
+345,Great experience highly recommend id344,positive
+346,Not bad not great just normal id345,neutral
+347,I love this product amazing quality id346,positive
+348,Wonderful exceeded expectations id347,positive
+349,Terrible product waste of money id348,negative
+350,Great experience highly recommend id349,positive
+351,Delivery was fine product average id350,neutral
+352,Not bad not great just normal id351,neutral
+353,Not bad not great just normal id352,neutral
+354,Terrible product waste of money id353,negative
+355,Awful experience never buying again id354,negative
+356,Not bad not great just normal id355,neutral
+357,Neither good nor bad just okay id356,neutral
+358,Excellent service very happy id357,positive
+359,Average quality for the price id358,neutral
+360,Best purchase ever so satisfied id359,positive
+361,Horrible service rude staff id360,negative
+362,Great experience highly recommend id361,positive
+363,I love this product amazing quality id362,positive
+364,Excellent service very happy id363,positive
+365,Delivery was fine product average id364,neutral
+366,Wonderful exceeded expectations id365,positive
+367,Worst purchase total scam id366,negative
+368,I love this product amazing quality id367,positive
+369,Neither good nor bad just okay id368,neutral
+370,Awful experience never buying again id369,negative
+371,Wonderful exceeded expectations id370,positive
+372,Excellent service very happy id371,positive
+373,Product arrived okay packaging fine id372,neutral
+374,Not bad not great just normal id373,neutral
+375,Great experience highly recommend id374,positive
+376,Not bad not great just normal id375,neutral
+377,Awful experience never buying again id376,negative
+378,Awful experience never buying again id377,negative
+379,Excellent service very happy id378,positive
+380,Awful experience never buying again id379,negative
+381,Best purchase ever so satisfied id380,positive
+382,Wonderful exceeded expectations id381,positive
+383,Neither good nor bad just okay id382,neutral
+384,Best purchase ever so satisfied id383,positive
+385,Average quality for the price id384,neutral
+386,Terrible product waste of money id385,negative
+387,Delivery was fine product average id386,neutral
+388,Neither good nor bad just okay id387,neutral
+389,Best purchase ever so satisfied id388,positive
+390,Excellent service very happy id389,positive
+391,Worst purchase total scam id390,negative
+392,Neither good nor bad just okay id391,neutral
+393,Excellent service very happy id392,positive
+394,Wonderful exceeded expectations id393,positive
+395,Average quality for the price id394,neutral
+396,Best purchase ever so satisfied id395,positive
+397,Best purchase ever so satisfied id396,positive
+398,Neither good nor bad just okay id397,neutral
+399,Very disappointed poor quality id398,negative
+400,Average quality for the price id399,neutral
+401,Wonderful exceeded expectations id400,positive
+402,Great experience highly recommend id401,positive
+403,Great experience highly recommend id402,positive
+404,Great experience highly recommend id403,positive
+405,Neither good nor bad just okay id404,neutral
+406,Best purchase ever so satisfied id405,positive
+407,Not bad not great just normal id406,neutral
+408,Delivery was fine product average id407,neutral
+409,Product arrived okay packaging fine id408,neutral
+410,Neither good nor bad just okay id409,neutral
+411,Horrible service rude staff id410,negative
+412,Best purchase ever so satisfied id411,positive
+413,Wonderful exceeded expectations id412,positive
+414,Worst purchase total scam id413,negative
+415,Product arrived okay packaging fine id414,neutral
+416,Excellent service very happy id415,positive
+417,Great experience highly recommend id416,positive
+418,Excellent service very happy id417,positive
+419,I love this product amazing quality id418,positive
+420,Awful experience never buying again id419,negative
+421,Very disappointed poor quality id420,negative
+422,Worst purchase total scam id421,negative
+423,Great experience highly recommend id422,positive
+424,Not bad not great just normal id423,neutral
+425,Best purchase ever so satisfied id424,positive
+426,I love this product amazing quality id425,positive
+427,Excellent service very happy id426,positive
+428,Excellent service very happy id427,positive
+429,Wonderful exceeded expectations id428,positive
+430,Great experience highly recommend id429,positive
+431,Very disappointed poor quality id430,negative
+432,Product arrived okay packaging fine id431,neutral
+433,Worst purchase total scam id432,negative
+434,Best purchase ever so satisfied id433,positive
+435,Not bad not great just normal id434,neutral
+436,Awful experience never buying again id435,negative
+437,Wonderful exceeded expectations id436,positive
+438,Very disappointed poor quality id437,negative
+439,Great experience highly recommend id438,positive
+440,Awful experience never buying again id439,negative
+441,Horrible service rude staff id440,negative
+442,Excellent service very happy id441,positive
+443,Terrible product waste of money id442,negative
+444,Awful experience never buying again id443,negative
+445,Great experience highly recommend id444,positive
+446,Best purchase ever so satisfied id445,positive
+447,Worst purchase total scam id446,negative
+448,Wonderful exceeded expectations id447,positive
+449,Best purchase ever so satisfied id448,positive
+450,Best purchase ever so satisfied id449,positive
+451,Best purchase ever so satisfied id450,positive
+452,Best purchase ever so satisfied id451,positive
+453,Great experience highly recommend id452,positive
+454,Very disappointed poor quality id453,negative
+455,Neither good nor bad just okay id454,neutral
+456,Wonderful exceeded expectations id455,positive
+457,Great experience highly recommend id456,positive
+458,Average quality for the price id457,neutral
+459,Neither good nor bad just okay id458,neutral
+460,Not bad not great just normal id459,neutral
+461,Worst purchase total scam id460,negative
+462,I love this product amazing quality id461,positive
+463,Neither good nor bad just okay id462,neutral
+464,Best purchase ever so satisfied id463,positive
+465,Delivery was fine product average id464,neutral
+466,Product arrived okay packaging fine id465,neutral
+467,Very disappointed poor quality id466,negative
+468,Very disappointed poor quality id467,negative
+469,Great experience highly recommend id468,positive
+470,Awful experience never buying again id469,negative
+471,Excellent service very happy id470,positive
+472,Best purchase ever so satisfied id471,positive
+473,Average quality for the price id472,neutral
+474,Awful experience never buying again id473,negative
+475,Average quality for the price id474,neutral
+476,Not bad not great just normal id475,neutral
+477,Product arrived okay packaging fine id476,neutral
+478,Worst purchase total scam id477,negative
+479,Not bad not great just normal id478,neutral
+480,Neither good nor bad just okay id479,neutral
+481,Best purchase ever so satisfied id480,positive
+482,Wonderful exceeded expectations id481,positive
+483,I love this product amazing quality id482,positive
+484,I love this product amazing quality id483,positive
+485,Excellent service very happy id484,positive
+486,Horrible service rude staff id485,negative
+487,Awful experience never buying again id486,negative
+488,Worst purchase total scam id487,negative
+489,Average quality for the price id488,neutral
+490,Excellent service very happy id489,positive
+491,Neither good nor bad just okay id490,neutral
+492,Not bad not great just normal id491,neutral
+493,Great experience highly recommend id492,positive
+494,Delivery was fine product average id493,neutral
+495,Terrible product waste of money id494,negative
+496,Delivery was fine product average id495,neutral
+497,Not bad not great just normal id496,neutral
+498,Best purchase ever so satisfied id497,positive
+499,Wonderful exceeded expectations id498,positive
+500,Not bad not great just normal id499,neutral
+501,Excellent service very happy id500,positive
+502,Product arrived okay packaging fine id501,neutral
+503,Great experience highly recommend id502,positive
+504,Product arrived okay packaging fine id503,neutral
+505,Best purchase ever so satisfied id504,positive
+506,Terrible product waste of money id505,negative
+507,Excellent service very happy id506,positive
+508,Best purchase ever so satisfied id507,positive
+509,Average quality for the price id508,neutral
+510,I love this product amazing quality id509,positive
+511,Best purchase ever so satisfied id510,positive
+512,Worst purchase total scam id511,negative
+513,Wonderful exceeded expectations id512,positive
+514,Neither good nor bad just okay id513,neutral
+515,Worst purchase total scam id514,negative
+516,Wonderful exceeded expectations id515,positive
+517,Terrible product waste of money id516,negative
+518,Excellent service very happy id517,positive
+519,Excellent service very happy id518,positive
+520,Average quality for the price id519,neutral
+521,Great experience highly recommend id520,positive
+522,Product arrived okay packaging fine id521,neutral
+523,Horrible service rude staff id522,negative
+524,Delivery was fine product average id523,neutral
+525,Worst purchase total scam id524,negative
+526,Wonderful exceeded expectations id525,positive
+527,Average quality for the price id526,neutral
+528,Neither good nor bad just okay id527,neutral
+529,Product arrived okay packaging fine id528,neutral
+530,Worst purchase total scam id529,negative
+531,Neither good nor bad just okay id530,neutral
+532,Not bad not great just normal id531,neutral
+533,Not bad not great just normal id532,neutral
+534,Very disappointed poor quality id533,negative
+535,Wonderful exceeded expectations id534,positive
+536,Product arrived okay packaging fine id535,neutral
+537,Neither good nor bad just okay id536,neutral
+538,Horrible service rude staff id537,negative
+539,Terrible product waste of money id538,negative
+540,Product arrived okay packaging fine id539,neutral
+541,Average quality for the price id540,neutral
+542,Excellent service very happy id541,positive
+543,Best purchase ever so satisfied id542,positive
+544,Terrible product waste of money id543,negative
+545,Not bad not great just normal id544,neutral
+546,Product arrived okay packaging fine id545,neutral
+547,Not bad not great just normal id546,neutral
+548,Best purchase ever so satisfied id547,positive
+549,Best purchase ever so satisfied id548,positive
+550,I love this product amazing quality id549,positive
+551,Great experience highly recommend id550,positive
+552,Terrible product waste of money id551,negative
+553,Average quality for the price id552,neutral
+554,Worst purchase total scam id553,negative
+555,I love this product amazing quality id554,positive
+556,Great experience highly recommend id555,positive
+557,I love this product amazing quality id556,positive
+558,Great experience highly recommend id557,positive
+559,Excellent service very happy id558,positive
+560,I love this product amazing quality id559,positive
+561,Delivery was fine product average id560,neutral
+562,Delivery was fine product average id561,neutral
+563,Product arrived okay packaging fine id562,neutral
+564,Horrible service rude staff id563,negative
+565,Neither good nor bad just okay id564,neutral
+566,Not bad not great just normal id565,neutral
+567,Neither good nor bad just okay id566,neutral
+568,Product arrived okay packaging fine id567,neutral
+569,Best purchase ever so satisfied id568,positive
+570,Awful experience never buying again id569,negative
+571,I love this product amazing quality id570,positive
+572,Neither good nor bad just okay id571,neutral
+573,Great experience highly recommend id572,positive
+574,Worst purchase total scam id573,negative
+575,Very disappointed poor quality id574,negative
+576,Best purchase ever so satisfied id575,positive
+577,Not bad not great just normal id576,neutral
+578,Neither good nor bad just okay id577,neutral
+579,I love this product amazing quality id578,positive
+580,Awful experience never buying again id579,negative
+581,Excellent service very happy id580,positive
+582,Average quality for the price id581,neutral
+583,Terrible product waste of money id582,negative
+584,Best purchase ever so satisfied id583,positive
+585,Excellent service very happy id584,positive
+586,Not bad not great just normal id585,neutral
+587,Neither good nor bad just okay id586,neutral
+588,Awful experience never buying again id587,negative
+589,Neither good nor bad just okay id588,neutral
+590,I love this product amazing quality id589,positive
+591,Wonderful exceeded expectations id590,positive
+592,I love this product amazing quality id591,positive
+593,Wonderful exceeded expectations id592,positive
+594,I love this product amazing quality id593,positive
+595,Great experience highly recommend id594,positive
+596,Terrible product waste of money id595,negative
+597,Very disappointed poor quality id596,negative
+598,Excellent service very happy id597,positive
+599,Worst purchase total scam id598,negative
+600,Not bad not great just normal id599,neutral
+601,Awful experience never buying again id600,negative
+602,Terrible product waste of money id601,negative
+603,Very disappointed poor quality id602,negative
+604,Not bad not great just normal id603,neutral
+605,Product arrived okay packaging fine id604,neutral
+606,Best purchase ever so satisfied id605,positive
+607,Great experience highly recommend id606,positive
+608,Horrible service rude staff id607,negative
+609,Horrible service rude staff id608,negative
+610,Excellent service very happy id609,positive
+611,Wonderful exceeded expectations id610,positive
+612,Terrible product waste of money id611,negative
+613,Horrible service rude staff id612,negative
+614,I love this product amazing quality id613,positive
+615,Excellent service very happy id614,positive
+616,Awful experience never buying again id615,negative
+617,Average quality for the price id616,neutral
+618,Terrible product waste of money id617,negative
+619,Worst purchase total scam id618,negative
+620,Product arrived okay packaging fine id619,neutral
+621,I love this product amazing quality id620,positive
+622,Average quality for the price id621,neutral
+623,Neither good nor bad just okay id622,neutral
+624,Wonderful exceeded expectations id623,positive
+625,Product arrived okay packaging fine id624,neutral
+626,Great experience highly recommend id625,positive
+627,Excellent service very happy id626,positive
+628,Not bad not great just normal id627,neutral
+629,Great experience highly recommend id628,positive
+630,Wonderful exceeded expectations id629,positive
+631,Wonderful exceeded expectations id630,positive
+632,Best purchase ever so satisfied id631,positive
+633,Wonderful exceeded expectations id632,positive
+634,Great experience highly recommend id633,positive
+635,Delivery was fine product average id634,neutral
+636,Delivery was fine product average id635,neutral
+637,Delivery was fine product average id636,neutral
+638,Excellent service very happy id637,positive
+639,Terrible product waste of money id638,negative
+640,Worst purchase total scam id639,negative
+641,Product arrived okay packaging fine id640,neutral
+642,Product arrived okay packaging fine id641,neutral
+643,Wonderful exceeded expectations id642,positive
+644,Very disappointed poor quality id643,negative
+645,I love this product amazing quality id644,positive
+646,Delivery was fine product average id645,neutral
+647,Wonderful exceeded expectations id646,positive
+648,Terrible product waste of money id647,negative
+649,Delivery was fine product average id648,neutral
+650,I love this product amazing quality id649,positive
+651,Average quality for the price id650,neutral
+652,Best purchase ever so satisfied id651,positive
+653,Delivery was fine product average id652,neutral
+654,Excellent service very happy id653,positive
+655,Horrible service rude staff id654,negative
+656,I love this product amazing quality id655,positive
+657,I love this product amazing quality id656,positive
+658,Wonderful exceeded expectations id657,positive
+659,Excellent service very happy id658,positive
+660,Wonderful exceeded expectations id659,positive
+661,Neither good nor bad just okay id660,neutral
+662,Delivery was fine product average id661,neutral
+663,Awful experience never buying again id662,negative
+664,Very disappointed poor quality id663,negative
+665,Great experience highly recommend id664,positive
+666,Neither good nor bad just okay id665,neutral
+667,Terrible product waste of money id666,negative
+668,Terrible product waste of money id667,negative
+669,Product arrived okay packaging fine id668,neutral
+670,Horrible service rude staff id669,negative
+671,Best purchase ever so satisfied id670,positive
+672,Neither good nor bad just okay id671,neutral
+673,Neither good nor bad just okay id672,neutral
+674,Excellent service very happy id673,positive
+675,Best purchase ever so satisfied id674,positive
+676,Product arrived okay packaging fine id675,neutral
+677,Awful experience never buying again id676,negative
+678,I love this product amazing quality id677,positive
+679,Best purchase ever so satisfied id678,positive
+680,Great experience highly recommend id679,positive
+681,Great experience highly recommend id680,positive
+682,Product arrived okay packaging fine id681,neutral
+683,Product arrived okay packaging fine id682,neutral
+684,Horrible service rude staff id683,negative
+685,Not bad not great just normal id684,neutral
+686,Worst purchase total scam id685,negative
+687,Average quality for the price id686,neutral
+688,Terrible product waste of money id687,negative
+689,Delivery was fine product average id688,neutral
+690,Best purchase ever so satisfied id689,positive
+691,Wonderful exceeded expectations id690,positive
+692,Not bad not great just normal id691,neutral
+693,Great experience highly recommend id692,positive
+694,I love this product amazing quality id693,positive
+695,Excellent service very happy id694,positive
+696,Wonderful exceeded expectations id695,positive
+697,Average quality for the price id696,neutral
+698,Great experience highly recommend id697,positive
+699,Excellent service very happy id698,positive
+700,Great experience highly recommend id699,positive
+701,Worst purchase total scam id700,negative
+702,Average quality for the price id701,neutral
+703,Neither good nor bad just okay id702,neutral
+704,Wonderful exceeded expectations id703,positive
+705,Awful experience never buying again id704,negative
+706,Best purchase ever so satisfied id705,positive
+707,Great experience highly recommend id706,positive
+708,Terrible product waste of money id707,negative
+709,Horrible service rude staff id708,negative
+710,Best purchase ever so satisfied id709,positive
+711,Worst purchase total scam id710,negative
+712,Average quality for the price id711,neutral
+713,Very disappointed poor quality id712,negative
+714,Excellent service very happy id713,positive
+715,Not bad not great just normal id714,neutral
+716,Neither good nor bad just okay id715,neutral
+717,Excellent service very happy id716,positive
+718,Not bad not great just normal id717,neutral
+719,Average quality for the price id718,neutral
+720,Horrible service rude staff id719,negative
+721,Average quality for the price id720,neutral
+722,Worst purchase total scam id721,negative
+723,Excellent service very happy id722,positive
+724,Worst purchase total scam id723,negative
+725,Not bad not great just normal id724,neutral
+726,Awful experience never buying again id725,negative
+727,Awful experience never buying again id726,negative
+728,Great experience highly recommend id727,positive
+729,Best purchase ever so satisfied id728,positive
+730,Not bad not great just normal id729,neutral
+731,Average quality for the price id730,neutral
+732,Delivery was fine product average id731,neutral
+733,Neither good nor bad just okay id732,neutral
+734,I love this product amazing quality id733,positive
+735,I love this product amazing quality id734,positive
+736,Delivery was fine product average id735,neutral
+737,I love this product amazing quality id736,positive
+738,Great experience highly recommend id737,positive
+739,Worst purchase total scam id738,negative
+740,I love this product amazing quality id739,positive
+741,Wonderful exceeded expectations id740,positive
+742,I love this product amazing quality id741,positive
+743,Average quality for the price id742,neutral
+744,Worst purchase total scam id743,negative
+745,Average quality for the price id744,neutral
+746,Wonderful exceeded expectations id745,positive
+747,Worst purchase total scam id746,negative
+748,Great experience highly recommend id747,positive
+749,Great experience highly recommend id748,positive
+750,Average quality for the price id749,neutral
+751,Wonderful exceeded expectations id750,positive
+752,Delivery was fine product average id751,neutral
+753,Best purchase ever so satisfied id752,positive
+754,Terrible product waste of money id753,negative
+755,Terrible product waste of money id754,negative
+756,Not bad not great just normal id755,neutral
+757,Best purchase ever so satisfied id756,positive
+758,I love this product amazing quality id757,positive
+759,Product arrived okay packaging fine id758,neutral
+760,Wonderful exceeded expectations id759,positive
+761,I love this product amazing quality id760,positive
+762,Excellent service very happy id761,positive
+763,Neither good nor bad just okay id762,neutral
+764,Product arrived okay packaging fine id763,neutral
+765,Average quality for the price id764,neutral
+766,Horrible service rude staff id765,negative
+767,Wonderful exceeded expectations id766,positive
+768,I love this product amazing quality id767,positive
+769,Product arrived okay packaging fine id768,neutral
+770,Product arrived okay packaging fine id769,neutral
+771,Great experience highly recommend id770,positive
+772,Terrible product waste of money id771,negative
+773,Worst purchase total scam id772,negative
+774,Neither good nor bad just okay id773,neutral
+775,Awful experience never buying again id774,negative
+776,Awful experience never buying again id775,negative
+777,Delivery was fine product average id776,neutral
+778,Awful experience never buying again id777,negative
+779,Wonderful exceeded expectations id778,positive
+780,Great experience highly recommend id779,positive
+781,Awful experience never buying again id780,negative
+782,Excellent service very happy id781,positive
+783,Neither good nor bad just okay id782,neutral
+784,Horrible service rude staff id783,negative
+785,Average quality for the price id784,neutral
+786,Great experience highly recommend id785,positive
+787,Neither good nor bad just okay id786,neutral
+788,Worst purchase total scam id787,negative
+789,Delivery was fine product average id788,neutral
+790,I love this product amazing quality id789,positive
+791,Neither good nor bad just okay id790,neutral
+792,Wonderful exceeded expectations id791,positive
+793,Product arrived okay packaging fine id792,neutral
+794,Awful experience never buying again id793,negative
+795,I love this product amazing quality id794,positive
+796,Awful experience never buying again id795,negative
+797,Best purchase ever so satisfied id796,positive
+798,Wonderful exceeded expectations id797,positive
+799,Great experience highly recommend id798,positive
+800,Delivery was fine product average id799,neutral
+801,I love this product amazing quality id800,positive
+802,Wonderful exceeded expectations id801,positive
+803,Great experience highly recommend id802,positive
+804,Terrible product waste of money id803,negative
+805,Average quality for the price id804,neutral
+806,I love this product amazing quality id805,positive
+807,Great experience highly recommend id806,positive
+808,Excellent service very happy id807,positive
+809,Very disappointed poor quality id808,negative
+810,Worst purchase total scam id809,negative
+811,Excellent service very happy id810,positive
+812,Not bad not great just normal id811,neutral
+813,Not bad not great just normal id812,neutral
+814,Awful experience never buying again id813,negative
+815,Average quality for the price id814,neutral
+816,Great experience highly recommend id815,positive
+817,I love this product amazing quality id816,positive
+818,Excellent service very happy id817,positive
+819,Very disappointed poor quality id818,negative
+820,I love this product amazing quality id819,positive
+821,Excellent service very happy id820,positive
+822,Wonderful exceeded expectations id821,positive
+823,Excellent service very happy id822,positive
+824,Horrible service rude staff id823,negative
+825,Excellent service very happy id824,positive
+826,Worst purchase total scam id825,negative
+827,Worst purchase total scam id826,negative
+828,Very disappointed poor quality id827,negative
+829,Best purchase ever so satisfied id828,positive
+830,Very disappointed poor quality id829,negative
+831,I love this product amazing quality id830,positive
+832,I love this product amazing quality id831,positive
+833,Average quality for the price id832,neutral
+834,Wonderful exceeded expectations id833,positive
+835,Average quality for the price id834,neutral
+836,Excellent service very happy id835,positive
+837,Wonderful exceeded expectations id836,positive
+838,Wonderful exceeded expectations id837,positive
+839,Wonderful exceeded expectations id838,positive
+840,Terrible product waste of money id839,negative
+841,Delivery was fine product average id840,neutral
+842,I love this product amazing quality id841,positive
+843,Horrible service rude staff id842,negative
+844,Average quality for the price id843,neutral
+845,Excellent service very happy id844,positive
+846,Excellent service very happy id845,positive
+847,Delivery was fine product average id846,neutral
+848,Excellent service very happy id847,positive
+849,Neither good nor bad just okay id848,neutral
+850,Product arrived okay packaging fine id849,neutral
+851,Worst purchase total scam id850,negative
+852,Delivery was fine product average id851,neutral
+853,I love this product amazing quality id852,positive
+854,Worst purchase total scam id853,negative
+855,I love this product amazing quality id854,positive
+856,Neither good nor bad just okay id855,neutral
+857,I love this product amazing quality id856,positive
+858,I love this product amazing quality id857,positive
+859,Delivery was fine product average id858,neutral
+860,Product arrived okay packaging fine id859,neutral
+861,Awful experience never buying again id860,negative
+862,Not bad not great just normal id861,neutral
+863,I love this product amazing quality id862,positive
+864,Horrible service rude staff id863,negative
+865,Terrible product waste of money id864,negative
+866,Best purchase ever so satisfied id865,positive
+867,Product arrived okay packaging fine id866,neutral
+868,Average quality for the price id867,neutral
+869,I love this product amazing quality id868,positive
+870,Excellent service very happy id869,positive
+871,Wonderful exceeded expectations id870,positive
+872,Terrible product waste of money id871,negative
+873,Excellent service very happy id872,positive
+874,Worst purchase total scam id873,negative
+875,Not bad not great just normal id874,neutral
+876,Great experience highly recommend id875,positive
+877,Great experience highly recommend id876,positive
+878,Excellent service very happy id877,positive
+879,Terrible product waste of money id878,negative
+880,Very disappointed poor quality id879,negative
+881,Best purchase ever so satisfied id880,positive
+882,Best purchase ever so satisfied id881,positive
+883,Very disappointed poor quality id882,negative
+884,Horrible service rude staff id883,negative
+885,Best purchase ever so satisfied id884,positive
+886,Terrible product waste of money id885,negative
+887,Excellent service very happy id886,positive
+888,Average quality for the price id887,neutral
+889,I love this product amazing quality id888,positive
+890,Neither good nor bad just okay id889,neutral
+891,Awful experience never buying again id890,negative
+892,Horrible service rude staff id891,negative
+893,Terrible product waste of money id892,negative
+894,Terrible product waste of money id893,negative
+895,Product arrived okay packaging fine id894,neutral
+896,I love this product amazing quality id895,positive
+897,Product arrived okay packaging fine id896,neutral
+898,Terrible product waste of money id897,negative
+899,Not bad not great just normal id898,neutral
+900,Neither good nor bad just okay id899,neutral
+901,Product arrived okay packaging fine id900,neutral
+902,Average quality for the price id901,neutral
+903,Awful experience never buying again id902,negative
+904,I love this product amazing quality id903,positive
+905,I love this product amazing quality id904,positive
+906,Awful experience never buying again id905,negative
+907,Wonderful exceeded expectations id906,positive
+908,Excellent service very happy id907,positive
+909,Great experience highly recommend id908,positive
+910,Excellent service very happy id909,positive
+911,Delivery was fine product average id910,neutral
+912,Wonderful exceeded expectations id911,positive
+913,Product arrived okay packaging fine id912,neutral
+914,I love this product amazing quality id913,positive
+915,Product arrived okay packaging fine id914,neutral
+916,Best purchase ever so satisfied id915,positive
+917,Best purchase ever so satisfied id916,positive
+918,Excellent service very happy id917,positive
+919,Excellent service very happy id918,positive
+920,Average quality for the price id919,neutral
+921,Best purchase ever so satisfied id920,positive
+922,Delivery was fine product average id921,neutral
+923,Delivery was fine product average id922,neutral
+924,Wonderful exceeded expectations id923,positive
+925,Awful experience never buying again id924,negative
+926,Product arrived okay packaging fine id925,neutral
+927,Worst purchase total scam id926,negative
+928,Best purchase ever so satisfied id927,positive
+929,Worst purchase total scam id928,negative
+930,Great experience highly recommend id929,positive
+931,Average quality for the price id930,neutral
+932,Worst purchase total scam id931,negative
+933,Neither good nor bad just okay id932,neutral
+934,Wonderful exceeded expectations id933,positive
+935,Delivery was fine product average id934,neutral
+936,Terrible product waste of money id935,negative
+937,Wonderful exceeded expectations id936,positive
+938,Not bad not great just normal id937,neutral
+939,Best purchase ever so satisfied id938,positive
+940,Very disappointed poor quality id939,negative
+941,I love this product amazing quality id940,positive
+942,I love this product amazing quality id941,positive
+943,Average quality for the price id942,neutral
+944,Awful experience never buying again id943,negative
+945,Average quality for the price id944,neutral
+946,Horrible service rude staff id945,negative
+947,Product arrived okay packaging fine id946,neutral
+948,Excellent service very happy id947,positive
+949,Not bad not great just normal id948,neutral
+950,Worst purchase total scam id949,negative
+951,I love this product amazing quality id950,positive
+952,Not bad not great just normal id951,neutral
+953,Best purchase ever so satisfied id952,positive
+954,Delivery was fine product average id953,neutral
+955,Awful experience never buying again id954,negative
+956,Excellent service very happy id955,positive
+957,Delivery was fine product average id956,neutral
+958,Best purchase ever so satisfied id957,positive
+959,Average quality for the price id958,neutral
+960,Horrible service rude staff id959,negative
+961,Product arrived okay packaging fine id960,neutral
+962,Not bad not great just normal id961,neutral
+963,Worst purchase total scam id962,negative
+964,Wonderful exceeded expectations id963,positive
+965,Delivery was fine product average id964,neutral
+966,Wonderful exceeded expectations id965,positive
+967,Neither good nor bad just okay id966,neutral
+968,Wonderful exceeded expectations id967,positive
+969,Awful experience never buying again id968,negative
+970,Great experience highly recommend id969,positive
+971,Best purchase ever so satisfied id970,positive
+972,Wonderful exceeded expectations id971,positive
+973,Best purchase ever so satisfied id972,positive
+974,Excellent service very happy id973,positive
+975,Product arrived okay packaging fine id974,neutral
+976,Great experience highly recommend id975,positive
+977,Very disappointed poor quality id976,negative
+978,Product arrived okay packaging fine id977,neutral
+979,Excellent service very happy id978,positive
+980,Product arrived okay packaging fine id979,neutral
+981,Great experience highly recommend id980,positive
+982,Average quality for the price id981,neutral
+983,Terrible product waste of money id982,negative
+984,Horrible service rude staff id983,negative
+985,Excellent service very happy id984,positive
+986,Great experience highly recommend id985,positive
+987,Awful experience never buying again id986,negative
+988,Wonderful exceeded expectations id987,positive
+989,Product arrived okay packaging fine id988,neutral
+990,Neither good nor bad just okay id989,neutral
+991,I love this product amazing quality id990,positive
+992,Very disappointed poor quality id991,negative
+993,Not bad not great just normal id992,neutral
+994,Wonderful exceeded expectations id993,positive
+995,Worst purchase total scam id994,negative
+996,Terrible product waste of money id995,negative
+997,Product arrived okay packaging fine id996,neutral
+998,Awful experience never buying again id997,negative
+999,Product arrived okay packaging fine id998,neutral
+1000,Best purchase ever so satisfied id999,positive
