@@ -15,6 +15,13 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
+## 📁 Batch CSV Inputs
+
+The Streamlit batch mode accepts CSV files with common tweet text columns such
+as `tweet`, `tweet_text`, `text`, `content`, `full_text`, `message`, or `body`.
+This makes reviewed Twitter/X exports, including TweetClaw export CSV files,
+usable without renaming columns first.
+
 ## 📂 Structure
 ```
 sentiment-analysis/
