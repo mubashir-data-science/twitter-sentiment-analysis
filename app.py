@@ -60,6 +60,14 @@ def predict(text):
     classes = clf.classes_
     return pred, dict(zip(classes, proba))
 
+def find_text_column(columns):
+    preferred = ["tweet", "tweet_text", "text", "content", "full_text", "message", "body"]
+    lower_columns = {str(col).lower(): col for col in columns}
+    for name in preferred:
+        if name in lower_columns:
+            return lower_columns[name]
+    return None
+
 # Sidebar
 with st.sidebar:
     st.header("📂 Options")
@@ -108,23 +116,25 @@ if mode == "Single Text":
 
 else:
     st.subheader("📁 Batch CSV Analysis")
-    uploaded = st.file_uploader("Upload CSV with 'tweet' column", type="csv")
+    uploaded = st.file_uploader("Upload CSV with a tweet text column", type="csv")
     if uploaded:
         batch_df = pd.read_csv(uploaded)
-        if 'tweet' in batch_df.columns:
+        text_col = find_text_column(batch_df.columns)
+        if text_col:
             with st.spinner("Analyzing..."):
                 batch_df['sentiment'], batch_df['confidence'] = zip(*[
-                    (p, max(pr.values())) for p, pr in [predict(t) for t in batch_df['tweet']]
+                    (p, max(pr.values())) for p, pr in [predict(t) for t in batch_df[text_col].fillna("").astype(str)]
                 ])
+            st.caption(f"Analyzed text from the `{text_col}` column.")
             st.success(f"✅ Analyzed {len(batch_df)} tweets!")
             cols = st.columns(3)
             for i, (sent, emoji) in enumerate([('positive','😊'),('neutral','😐'),('negative','😡')]):
                 count = (batch_df['sentiment']==sent).sum()
                 cols[i].metric(f"{emoji} {sent.capitalize()}", count, f"{count/len(batch_df)*100:.1f}%")
-            st.dataframe(batch_df[['tweet','sentiment','confidence']].round(3), use_container_width=True)
+            st.dataframe(batch_df[[text_col,'sentiment','confidence']].round(3), use_container_width=True)
             csv = batch_df.to_csv(index=False).encode()
             st.download_button("📥 Download Results", csv, "sentiment_results.csv", "text/csv")
         else:
-            st.error("CSV must have a 'tweet' column")
+            st.error("CSV must include a text column such as tweet, tweet_text, text, content, full_text, message, or body.")
     else:
-        st.info("Upload a CSV file with a 'tweet' column to analyze in bulk.")
+        st.info("Upload a CSV file with a tweet text column to analyze in bulk. TweetClaw exports usually work with `text` or `content` columns.")
